@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#05070b" />
+  <meta http-equiv="Cache-Control" content="no-store" />
+  <title>Afterimage Lab · Mist Memory</title>
+  <link rel="stylesheet" href="./mist.css?v=mist-memory-20260621" />
+</head>
+<body>
+  <div class="page-transition" aria-hidden="true">
+    <span class="transition-panel transition-panel-a"></span>
+    <span class="transition-panel transition-panel-b"></span>
+    <span class="transition-line"></span>
+    <span class="transition-label">Mist Memory</span>
+  </div>
+
+  <div class="mist-grain" aria-hidden="true"></div>
+
+  <header class="mist-header" aria-label="Mist Memory 导航">
+    <a class="brand" href="./index.html#mist" data-page-transition data-transition-label="Returning to Afterimage Lab">
+      Afterimage Lab
+    </a>
+    <nav aria-label="记忆节点">
+      <a href="#signal">Signal</a>
+      <a href="#frames">Frames</a>
+      <a href="#route">Route</a>
+    </nav>
+    <button type="button" class="sound-button" data-sound-toggle aria-pressed="false">Sound off</button>
+  </header>
+
+  <main>
+    <section class="mist-hero" id="signal" aria-labelledby="mist-title">
+      <video class="hero-video" data-mist-video autoplay muted loop playsinline preload="metadata" poster="assets/mist-storyboard/01_雾中山路_远处轮廓.png">
+        <source src="assets/mist-video/mist-memory-12s-jimeng.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-fog" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p>Yunnan / Laoyaoshan</p>
+        <h1 id="mist-title">Mist<br>Memory</h1>
+        <span>雨雾山路、人物残影和旅行照片碎片，被整理成一个 12 秒影像房间。</span>
+      </div>
+      <div class="hero-panel">
+        <strong>12s motion study</strong>
+        <small>video · six frames · weather memory</small>
+      </div>
+    </section>
+
+    <section class="memory-stage" id="frames" aria-labelledby="frames-title">
+      <div class="stage-copy">
+        <p>Selected frames</p>
+        <h2 id="frames-title">Six moments before the fog closes.</h2>
+        <span>滚动时，当前分镜会被放大成主视觉。鼠标经过画面时，只擦开一层雾，不再使用扫描圆圈。</span>
+      </div>
+
+      <div class="frame-viewer" data-frame-viewer>
+        <img class="frame-main" data-frame-main src="assets/mist-storyboard/01_雾中山路_远处轮廓.png" alt="雾中山路远处轮廓" />
+        <img class="frame-ghost frame-ghost-a" src="assets/alpine/IMG_2724.jpg" alt="" />
+        <img class="frame-ghost frame-ghost-b" src="assets/alpine/DSCF0311.jpg" alt="" />
+        <div class="fog-reveal" aria-hidden="true"></div>
+        <div class="frame-readout">
+          <span data-frame-index>01 / 06</span>
+          <strong data-frame-title>雾中山路</strong>
+          <small data-frame-note>远处轮廓从雨里出现。</small>
+        </div>
+      </div>
+
+      <ol class="frame-timeline" data-frame-timeline aria-label="Mist Memory 分镜列表">
+        <li>
+          <button type="button" data-frame="0" class="is-active">
+            <img src="assets/mist-storyboard/01_雾中山路_远处轮廓.png" alt="" />
+            <span>01</span>
+            <strong>雾中山路</strong>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-frame="1">
+            <img src="assets/mist-storyboard/02_雨雾山路_人物靠近.png" alt="" />
+            <span>02</span>
+            <strong>人物靠近</strong>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-frame="2">
+            <img src="assets/mist-storyboard/03_近景人物_橙色镜片.png" alt="" />
+            <span>03</span>
+            <strong>橙色镜片</strong>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-frame="3">
+            <img src="assets/mist-storyboard/04_照片碎片_记忆爆发.png" alt="" />
+            <span>04</span>
+            <strong>记忆爆发</strong>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-frame="4">
+            <img src="assets/mist-storyboard/05_半透明残影_雾中溶解.png" alt="" />
+            <span>05</span>
+            <strong>雾中溶解</strong>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-frame="5">
+            <img src="assets/mist-storyboard/06_最终残影_信号封存.png" alt="" />
+            <span>06</span>
+            <strong>信号封存</strong>
+          </button>
+        </li>
+      </ol>
+    </section>
+
+    <section class="route-section" id="route" aria-labelledby="route-title">
+      <div class="route-copy">
+        <p>Route memory</p>
+        <h2 id="route-title">The road becomes an archive.</h2>
+        <span>这不是一条精确地图，而是一段被天气重新编排的路线：人像、山路、远处村落和照片碎片在同一个雾层里重叠。</span>
+      </div>
+
+      <div class="route-strip" aria-label="云南老药山素材">
+        <img src="assets/alpine/IMG_2720.jpg" alt="云南老药山照片 1" />
+        <img src="assets/alpine/IMG_2721.jpg" alt="云南老药山照片 2" />
+        <img src="assets/alpine/IMG_2722.jpg" alt="云南老药山照片 3" />
+        <img src="assets/alpine/IMG_2723.jpg" alt="云南老药山照片 4" />
+        <img src="assets/alpine/IMG_2724.jpg" alt="云南老药山雨雾人像" />
+        <img src="assets/alpine/IMG_2725.jpg" alt="云南老药山照片 5" />
+        <img src="assets/alpine/IMG_2726.jpg" alt="云南老药山照片 6" />
+      </div>
+
+      <div class="exit-row">
+        <a href="./album.html" data-page-transition data-transition-label="Entering Film Archive">Open Film Archive</a>
+        <a href="./index.html#works" data-page-transition data-transition-label="Returning to Afterimage Lab">Back to Lab</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="./mist.js?v=mist-memory-20260621"></script>
+</body>
+</html>

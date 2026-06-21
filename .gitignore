@@ -1,0 +1,12 @@
+.DS_Store
+**/.DS_Store
+
+# 不上传原始大素材，只保留网页运行用的 web 压缩素材
+assets/trail/旅行影集/图片素材/
+
+# 历史备份和旧实验不进入 GitHub 发布版
+_preserved/
+
+# 本地截图和临时检查文件
+screenshots/
+*.log

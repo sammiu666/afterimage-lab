@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07090f" />
+    <meta http-equiv="Cache-Control" content="no-store" />
+    <title>Afterimage Lab · Film Archive</title>
+    <link rel="stylesheet" href="./album.css?v=afterimage-lab-pass-20260602" />
+  </head>
+  <body>
+    <div class="page-transition" aria-hidden="true">
+      <span class="transition-panel transition-panel-top"></span>
+      <span class="transition-panel transition-panel-bottom"></span>
+      <span class="transition-beam"></span>
+      <span class="transition-label">Afterimage Lab</span>
+    </div>
+
+    <a class="lab-return" href="./index.html#archive" data-page-transition data-transition-label="Returning to Lab" aria-label="返回 Afterimage Lab">
+      <span>Afterimage Lab</span>
+      <strong>Exit archive</strong>
+    </a>
+
+    <main class="archive-shell">
+      <section class="archive-panel" aria-label="旅行档案">
+        <div class="ambient ambient-a"></div>
+        <div class="ambient ambient-b"></div>
+        <div class="grid-lines"></div>
+
+        <header class="topbar">
+          <span class="signal"></span>
+          <span>ARCHIVE CHAMBER</span>
+          <span class="season">2026</span>
+        </header>
+
+        <div class="hero-copy">
+          <p class="eyebrow" id="chapterLabel">TRAVEL INDEX</p>
+          <h1 id="placeTitle">CHINA<br />2026</h1>
+          <p class="summary" id="placeSummary">
+            从城市蓝天到川西雪线，从阳朔窗边到海边日光，把这些旅行切片整理成一条可以滑动的视觉路线。
+          </p>
+        </div>
+
+        <div class="metrics">
+          <div>
+            <span id="photoCount">55</span>
+            <small>PHOTOS</small>
+          </div>
+          <div>
+            <span id="toneLabel">ARCHIVE</span>
+            <small>MOOD</small>
+          </div>
+          <div>
+            <span id="activeIndex">07</span>
+            <small>INDEX</small>
+          </div>
+        </div>
+
+        <nav class="chapter-nav" id="chapterNav" aria-label="地点章节"></nav>
+      </section>
+
+      <section class="gallery-panel" aria-label="照片展示">
+        <div class="gallery-head">
+          <div>
+            <p id="galleryKicker">ROUTE OVERVIEW</p>
+            <strong id="selectedCaption">选择一个地点开始浏览</strong>
+          </div>
+          <div class="controls">
+            <button class="icon-button home-button" id="homeBtn" aria-label="返回封面">⌂</button>
+            <button class="icon-button" id="prevBtn" aria-label="上一张">‹</button>
+            <button class="icon-button" id="nextBtn" aria-label="下一张">›</button>
+          </div>
+        </div>
+
+        <div class="rail-wrap">
+          <div class="gallery-rail" id="galleryRail"></div>
+        </div>
+
+        <div class="film-dock" id="filmDock" aria-label="照片胶卷缩略图"></div>
+
+        <div class="progress">
+          <span id="progressBar"></span>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="lightbox" id="lightbox">
+      <button class="close-button" id="closeLightbox" aria-label="关闭">×</button>
+      <img id="lightboxImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" />
+      <p id="lightboxCaption"></p>
+    </dialog>
+
+    <script src="./album.js?v=afterimage-lab-pass-20260602"></script>
+  </body>
+</html>

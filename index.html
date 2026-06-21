@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#05060a" />
+  <meta http-equiv="Cache-Control" content="no-store" />
+  <title>Afterimage Lab</title>
+  <link rel="stylesheet" href="styles.css?v=experiments-about-20260620" />
+</head>
+<body>
+  <canvas class="ambient-canvas" id="ambientCanvas" aria-hidden="true"></canvas>
+  <div class="grain-layer" aria-hidden="true"></div>
+  <div class="cursor-orb" data-cursor-orb aria-hidden="true"></div>
+
+  <div class="sound-gate" data-sound-gate>
+    <div class="gate-mark">Afterimage Lab</div>
+    <div class="gate-panel">
+      <span>Interactive sound system</span>
+      <h1>Enter<br>the lab</h1>
+      <p>点击进入后直接开启音效，拖尾、切换、滚动和页面转场都会带有交互反馈。</p>
+      <div class="gate-actions">
+        <button type="button" class="gate-primary" data-enter-sound>Enter lab</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-transition" aria-hidden="true">
+    <span class="transition-panel transition-panel-a"></span>
+    <span class="transition-panel transition-panel-b"></span>
+    <span class="transition-line"></span>
+    <span class="transition-label" data-transition-copy>Afterimage Lab</span>
+  </div>
+
+  <header class="site-header" aria-label="主导航">
+    <a class="brand-mark" href="#hero" data-nav-target="hero">Afterimage Lab</a>
+    <nav class="nav-links" aria-label="页面段落">
+      <a href="#hero" data-nav-target="hero">Trail</a>
+      <a href="#rooms" data-nav-target="rooms">Rooms</a>
+      <a href="#works" data-nav-target="works">Works</a>
+      <a href="#archive" data-nav-target="archive">Archive</a>
+      <a href="./mist.html" data-page-transition data-transition-label="Entering Mist Memory">Mist</a>
+      <a href="#about" data-nav-target="about">About</a>
+    </nav>
+    <button type="button" class="sound-toggle" data-sound-toggle aria-pressed="false">Sound off</button>
+  </header>
+
+  <div class="scroll-meter" aria-hidden="true">
+    <span data-scroll-meter></span>
+  </div>
+
+  <main>
+    <section class="hero-section scene" id="hero" data-scene="trail" aria-labelledby="hero-title">
+      <div class="trail-layer" id="trailLayer" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <p class="scene-label">Travel image trail</p>
+        <h1 id="hero-title">Afterimage<br>Lab</h1>
+        <p>
+          鼠标划过时，旅行照片像残影一样被唤醒。这里是入口，不是介绍页：先让图片、声音和速度把人拉进来。
+        </p>
+      </div>
+
+      <aside class="hero-console" aria-label="当前实验状态">
+        <span class="console-line"></span>
+        <small>Current signal</small>
+        <strong data-live-room-title>Image Trail</strong>
+        <p data-live-room-note>move fast to reveal image fragments</p>
+      </aside>
+
+      <div class="hero-strip" aria-label="旅行照片预览" data-hero-strip></div>
+    </section>
+
+    <section class="rooms-section scene" id="rooms" data-scene="rooms" aria-labelledby="rooms-title">
+      <div class="section-heading">
+        <p class="scene-label">Experiment rooms</p>
+        <h2 id="rooms-title">Choose a room<br>without leaving the atmosphere.</h2>
+      </div>
+
+      <div class="rooms-grid">
+        <ol class="room-list" aria-label="实验房间">
+          <li>
+            <a class="room-card is-active" href="./album.html" data-room="0" data-page-transition data-transition-label="Entering Film Archive">
+              <span>01</span>
+              <strong>Travel Film Archive</strong>
+              <small>55 photos · draggable chamber</small>
+            </a>
+          </li>
+          <li>
+            <a class="room-card" href="./mist.html" data-room="1" data-page-transition data-transition-label="Entering Mist Memory">
+              <span>02</span>
+              <strong>Mist Memory</strong>
+              <small>Yunnan · rain portrait</small>
+            </a>
+          </li>
+          <li>
+            <a class="room-card" href="#archive" data-room="2">
+              <span>03</span>
+              <strong>Route Memory</strong>
+              <small>road, map, fragments</small>
+            </a>
+          </li>
+          <li>
+            <a class="room-card" href="./mist.html" data-room="3" data-page-transition data-transition-label="Entering Mist Memory">
+              <span>04</span>
+              <strong>Mountain Film</strong>
+              <small>weather, video, pulse</small>
+            </a>
+          </li>
+        </ol>
+
+        <div class="room-preview" aria-hidden="true">
+          <img class="room-preview-bg" data-room-bg src="assets/trail/旅行影集/web/川西/甲玉拉措.jpg" alt="" />
+          <div class="room-preview-disc">
+            <img data-room-disc src="assets/trail/旅行影集/web/川西/甲玉拉措.jpg" alt="" />
+          </div>
+          <div class="room-preview-meta">
+            <span data-room-count>01 / 04</span>
+            <strong data-room-title>Travel Film Archive</strong>
+            <small data-room-note>55 photos · draggable chamber</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="works-section scene" id="works" data-scene="works" aria-labelledby="works-title">
+      <div class="section-heading">
+        <p class="scene-label">Experiments index</p>
+        <h2 id="works-title">Four rooms,<br>one afterimage system.</h2>
+        <p>把现在已有的照片、视频和交互整理成作品入口。每个房间都可以继续扩展成独立页面，而不是只停留在首页预览。</p>
+      </div>
+
+      <div class="works-grid" aria-label="Afterimage Lab 实验目录">
+        <a class="work-entry work-entry-large" href="#hero" data-nav-target="hero">
+          <span>01 / Live</span>
+          <strong>Image Trail</strong>
+          <small>cursor speed · travel fragments · interactive sound</small>
+          <img src="assets/trail/旅行影集/web/川西/格底拉姆天空之城1.JPG" alt="" />
+        </a>
+        <a class="work-entry" href="./album.html" data-page-transition data-transition-label="Entering Film Archive">
+          <span>02 / Archive</span>
+          <strong>Film Archive</strong>
+          <small>55 photos · draggable film chamber</small>
+          <img src="assets/trail/旅行影集/web/川西/甲玉拉措.jpg" alt="" />
+        </a>
+        <a class="work-entry" href="./mist.html" data-page-transition data-transition-label="Entering Mist Memory">
+          <span>03 / Video</span>
+          <strong>Mist Memory</strong>
+          <small>Yunnan · 12s generated motion study</small>
+          <img src="assets/mist-storyboard/04_照片碎片_记忆爆发.png" alt="" />
+        </a>
+        <a class="work-entry" href="#archive" data-nav-target="archive">
+          <span>04 / Draft</span>
+          <strong>Route Memory</strong>
+          <small>roads, maps, stills · next experiment</small>
+          <img src="assets/trail/旅行影集/web/川西/理小路1.jpg" alt="" />
+        </a>
+      </div>
+    </section>
+
+    <section class="archive-section scene" id="archive" data-scene="archive" aria-labelledby="archive-title">
+      <div class="archive-copy">
+        <p class="scene-label">Archive chamber</p>
+        <h2 id="archive-title">A film page should feel like opening a sealed drawer.</h2>
+        <p>胶卷主题影集继续保留，但入口不再只是一个按钮。它更像暗房里的光台：照片被压在玻璃下，点击时整层影像被揭开。</p>
+        <a class="archive-cta" href="./album.html" data-page-transition data-transition-label="Entering Film Archive">
+          Open film archive
+        </a>
+      </div>
+
+      <a class="archive-table" href="./album.html" data-page-transition data-transition-label="Entering Film Archive" aria-label="打开 Travel Film Archive">
+        <div class="archive-table-glass" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="film-river" aria-label="旅行胶卷预览" data-film-river></div>
+        <div class="archive-table-meta">
+          <span>ROLL 01</span>
+          <strong>Travel Film Archive</strong>
+          <small>55 photos · contact sheet chamber</small>
+        </div>
+      </a>
+    </section>
+
+    <section class="mist-section scene" id="mist" data-scene="mist" aria-labelledby="mist-title">
+      <video class="mist-video" autoplay muted loop playsinline preload="metadata" poster="assets/mist-storyboard/01_雾中山路_远处轮廓.png">
+        <source src="assets/mist-video/mist-memory-12s-jimeng.mp4" type="video/mp4" />
+      </video>
+      <div class="mist-copy">
+        <p class="scene-label">Yunnan / Laoyaoshan</p>
+        <h2 id="mist-title">Mist<br>Memory</h2>
+        <p>雨雾、人物和山路可以成为这个站的第三个正式房间。鼠标靠近画面时，不再是扫描圆圈，而是像雾被擦开。</p>
+        <a class="archive-cta mist-cta" href="./mist.html" data-page-transition data-transition-label="Entering Mist Memory">
+          Enter mist memory
+        </a>
+      </div>
+
+      <div class="mist-device" data-mist-device>
+        <img class="mist-base" src="assets/alpine/IMG_2724.jpg" alt="云南老药山雨雾中的人像" />
+        <img class="mist-reveal mist-reveal-a" src="assets/alpine/IMG_2721.jpg" alt="" />
+        <img class="mist-reveal mist-reveal-b" src="assets/alpine/DSCF0311.jpg" alt="" />
+        <div class="mist-caption">
+          <span>MIST MEMORY</span>
+          <small>rain, road, portrait · selected frames</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section scene" id="about" data-scene="about" aria-labelledby="about-title">
+      <div class="about-copy">
+        <p class="scene-label">About signal</p>
+        <h2 id="about-title">Sammuel collects places as moving images.</h2>
+        <p>
+          Sammuel 毕业于深圳大学 SZU 与北师港浸大 BNBU。爱好旅行、摄影和美食，也喜欢把旅途中的天气、光线、路和人物重新做成可以进入的网页房间。
+        </p>
+      </div>
+
+      <div class="about-console" aria-label="Sammuel profile">
+        <div>
+          <span>Name</span>
+          <strong>Sammuel</strong>
+        </div>
+        <div>
+          <span>Education</span>
+          <strong>SZU / BNBU</strong>
+        </div>
+        <div>
+          <span>Signals</span>
+          <strong>Travel · Photography · Food</strong>
+        </div>
+        <p>I collect places as moving images, then rebuild them as interactive rooms.</p>
+      </div>
+    </section>
+
+    <section class="next-section scene" id="next" data-scene="next" aria-labelledby="next-title">
+      <div class="next-stack">
+        <p class="scene-label">Next build</p>
+        <h2 id="next-title">The lab now has rooms.</h2>
+        <p>下一步可以把 Mist Memory 独立成作品页，再把影集页接入同一套声音、转场和档案索引，让每个房间都有完整的进入方式。</p>
+      </div>
+      <a class="next-card" href="./album.html" data-page-transition data-transition-label="Entering Film Archive">
+        <span>Continue</span>
+        <strong>Film Archive</strong>
+        <small>enter with transition sound</small>
+      </a>
+    </section>
+  </main>
+
+  <script src="script.js?v=experiments-about-20260620"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#07090f" />
+  <title>Afterimage Lab · Experiment Index</title>
+  <link rel="stylesheet" href="lab-index.css?v=lab-index-20260615-2" />
+</head>
+<body>
+  <main class="lab-index" data-mood="darkroom">
+    <section class="index-shell" aria-labelledby="index-title">
+      <header class="index-header">
+        <a href="./index.html" class="brand">Afterimage Lab</a>
+        <nav class="mode-switch" aria-label="视觉模式">
+          <button type="button" class="is-active" data-mood="darkroom">Darkroom</button>
+          <button type="button" data-mood="mist">Mist</button>
+          <button type="button" data-mood="film">Film</button>
+        </nav>
+        <button type="button" class="sound-toggle" data-sound-toggle aria-pressed="false">
+          Sound off
+        </button>
+      </header>
+
+      <div class="index-intro">
+        <p>Prototype · Experiment Index</p>
+        <h1 id="index-title">Choose<br>an image room</h1>
+      </div>
+
+      <div class="project-preview" aria-hidden="true">
+        <img class="preview-bg" data-preview-bg src="assets/alpine/IMG_2724.jpg" alt="" />
+        <div class="preview-orb">
+          <img data-preview-orb src="assets/alpine/IMG_2724.jpg" alt="" />
+        </div>
+        <div class="image-trace" data-image-trace></div>
+        <div class="preview-meta">
+          <span data-preview-count>01 / 05</span>
+          <strong data-preview-title>Mist Memory</strong>
+          <small data-preview-note>rain portrait, Yunnan</small>
+        </div>
+      </div>
+
+      <ol class="project-list" aria-label="实验目录">
+        <li>
+          <a href="./index.html#alpine" class="project-link is-active" data-index="0">
+            <span>01</span>
+            <strong>Mist Memory</strong>
+            <small>rain portrait, Yunnan</small>
+          </a>
+        </li>
+        <li>
+          <a href="./album.html" class="project-link" data-index="1">
+            <span>02</span>
+            <strong>Travel Film Archive</strong>
+            <small>55 photos, chamber</small>
+          </a>
+        </li>
+        <li>
+          <a href="./index.html#future" class="project-link" data-index="2">
+            <span>03</span>
+            <strong>Route Memory</strong>
+            <small>map, road, fragments</small>
+          </a>
+        </li>
+        <li>
+          <a href="./index.html#future" class="project-link" data-index="3">
+            <span>04</span>
+            <strong>Mountain Film</strong>
+            <small>video, weather, portrait</small>
+          </a>
+        </li>
+        <li>
+          <a href="./index.html#future" class="project-link" data-index="4">
+            <span>05</span>
+            <strong>Night Archive</strong>
+            <small>city lights, slow shutter</small>
+          </a>
+        </li>
+      </ol>
+
+      <footer class="index-footer">
+        <span>hover / scroll / sound prototype</span>
+        <span>for Afterimage Lab</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="lab-index.js?v=lab-index-20260615-2"></script>
+</body>
+</html>
